@@ -18,4 +18,26 @@ body{background:#f7f6f2}
 .quizbox{border:2px solid var(--ink);box-shadow:7px 7px 0 var(--red)}.progress span{background:var(--red)}.option.selected{border-color:var(--red);box-shadow:inset 5px 0 var(--red)}.label{color:var(--red)}.notice{border-left-color:var(--red)}
 .sticky{border-top:3px solid var(--red)}
 @media(max-width:780px){.hero{padding:47px 0}.hero:after{right:-120px;width:46%;opacity:.45}.hero-grid{position:relative}.hero h1{font-size:clamp(43px,12vw,58px)}.section.dark:after{right:-190px}.strip{font-size:12px}.section.dark{border-top-width:5px;border-bottom-width:5px}}
+/* Refined pass: retain contrast, remove the arena excess. */
+:root{--red:#bd202b;--red2:#941a22;--soft:#efeee9;--ink:#141413}
+.hero{background:#141413}
+.hero:after,.section.dark:after{display:none}
+.hero h1 em{color:#fff;text-shadow:none;text-decoration-thickness:.075em;text-underline-offset:.16em}
+h1,h2,h3{font-style:normal}
+.section h2 em{font-style:italic;text-decoration-thickness:.075em;text-underline-offset:.16em}
+.btn{box-shadow:none;text-transform:none;letter-spacing:0;transition:background .15s}
+.btn:hover{transform:none;box-shadow:none;background:var(--red2)}
+.strip{background:#141413;border:0;text-transform:none;letter-spacing:0;font-weight:400}
+.section.dark{border:0;background:#141413}
+.section.dark .bullets li{border-bottom:0;padding:7px 0}
+.hero-art{box-shadow:7px 7px 0 #bd202b}
+.quote{box-shadow:3px 3px 0 #bd202b}
+.routecard{border:1px solid var(--line);box-shadow:none}
+.routecard:nth-child(2){background:#f7f6f2;color:var(--ink)}
+.routecard:nth-child(2) p{color:#44443e}
+.routecard:nth-child(2) .label{color:var(--red)}
+.band{background:#141413;border-left:5px solid var(--red);box-shadow:none}
+.band h2{text-decoration-thickness:2px;text-underline-offset:4px}
+.pagehero{background:#141413;border-bottom:4px solid var(--red)}
+.quizbox{box-shadow:3px 3px 0 var(--red)}
 </style></head><body><header class="top wrap"><a href="index.html" aria-label="The Endless Creative home"><img class="logo" src="tec-logo.png" alt="The Endless Creative"></a><div class="top-note">Customer acquisition for established home-service businesses</div></header><main><section class="pagehero"><div class="wrap"><div class="kicker">Post-acceptance prototype</div><h1>Implementation starts with a clear handoff.</h1><p class="lead">This page demonstrates the intended onboarding sequence only. It is not an agreement, invoice, payment confirmation, or request for account access.</p><div class="notice"><b>Demo only:</b> No contract, payment processor, CRM, ad account, calendar, or client workspace is connected.</div></div></section><section class="section white"><div class="wrap"><div class="steps"><div class="step"><i>01</i><b>Confirm scope</b><p>Document the selected lane, deliverables, owner, responsibilities, and decision points.</p></div><div class="step"><i>02</i><b>Complete intake</b><p>Share service details, areas, current lead path, team roles, and approved proof.</p></div><div class="step"><i>03</i><b>Review access</b><p>Use an approved secure process for only the access required. Never send passwords by email.</p></div><div class="step"><i>04</i><b>Map the build</b><p>Agree the page, qualification, response, booking, follow-up, and tracking sequence.</p></div><div class="step"><i>05</i><b>Review before launch</b><p>Test each path and obtain written approval before any live publishing or ad activity.</p></div></div></div></section><section class="section soft"><div class="wrap split"><div><h2>Helpful items to prepare</h2><ul class="bullets"><li>Service list and priority work</li><li>Service-area boundaries and exclusions</li><li>Typical project values and margin context</li><li>Sales and fulfillment owners</li><li>Current systems and response steps</li><li>Approved brand, photos, and verified proof</li></ul></div><div><h2>Access is not the first step</h2><p>We document the required systems and secure route before requesting anything. Live pages, automations, ads, budgets, payment connections, and client systems require explicit approval.</p></div></div></section></main><footer class="footer"><div class="wrap">The Endless Creative · Internal static review version. No live form, calendar, CRM, checkout, or payment connection is active.</div></footer></body></html>
