@@ -13,7 +13,7 @@ A self-contained, mobile-first static review funnel for established home-service
 - `onboarding.html` — post-acceptance onboarding demo, not a contract or live intake.
 
 ## Live vs placeholder
-All routes are static and public after GitHub Pages deployment. The application only saves answers in the visitor's local browser storage; there is no network submission. No CRM, calendar, payment, checkout, ads, live automation, client system, or onboarding integration is connected. The static prototype does not currently automate routing from the application to the booking, not-ready, not-fit, or blueprint pages. The booking, confirmation, blueprint purchase, and onboarding surfaces are labeled as review/demo placeholders. No testimonials, customer results, guarantees, or urgency claims are included.
+All routes are static and public after GitHub Pages deployment. The application only saves answers in the visitor's local browser storage; there is no network submission. No CRM, calendar, payment, checkout, ads, live automation, client system, or onboarding integration is connected. The static prototype does not automate routing from the application to the booking, not-ready, not-fit, or blueprint pages. The booking, confirmation, blueprint purchase, and onboarding surfaces are labeled as review/demo placeholders. No testimonials, customer results, guarantees, or urgency claims are included.
 
 ## Preview locally
 Open `index.html` directly, or run `python3 -m http.server 8000` from this directory and visit `http://localhost:8000`. All page links are relative.
