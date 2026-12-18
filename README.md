@@ -25,4 +25,4 @@ Open `index.html`, or run `python3 -m http.server 8000` from this directory and 
 Copy the page family and tailor buyer language, service area, job qualification, economics, objections, and proof together for roofing, HVAC, remodeling, fencing, landscaping, plumbing, electrical, or another service. Keep claims evidence-based and preserve the local-only application unless a verified endpoint is approved.
 
 ## Design and build
-Black-led TEC identity with white type, a restrained red action accent, original photo assets, responsive layouts, inline CSS and JavaScript, and no external runtime dependencies. The photo-led layout is informed by the Maxximum Motors demo's clarity and visual rhythm, without borrowing its brand or claims.
+Black-led TEC identity with white type, warm gold highlight and action accents, original photo assets, responsive layouts, inline CSS and JavaScript, and no external runtime dependencies. The photo-led layout is informed by the Maxximum Motors demo's clarity and visual rhythm, without borrowing its brand or claims.
